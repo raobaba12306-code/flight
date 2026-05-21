@@ -1,0 +1,45 @@
+# OS/editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Keil uVision user settings
+*.uvguix.*
+*.uvoptx
+
+# Common embedded build artifacts
+*.o
+*.d
+*.crf
+*.axf
+*.elf
+*.hex
+*.bin
+*.lib
+*.lst
+*.map
+*.htm
+*.dep
+*.bak
+*.tmp
+
+# Generated folders
+Debug/
+Release/
+Listings/
+Objects/
+
+# STM32Cube / CMSIS content not used by this project
+flight_hal/Drivers/CMSIS/Core/
+flight_hal/Drivers/CMSIS/Core_A/
+flight_hal/Drivers/CMSIS/docs/
+flight_hal/Drivers/CMSIS/DSP/
+flight_hal/Drivers/CMSIS/Lib/
+flight_hal/Drivers/CMSIS/NN/
+flight_hal/Drivers/CMSIS/RTOS/
+flight_hal/Drivers/CMSIS/RTOS2/
+flight_hal/Drivers/CMSIS/Device/ST/STM32F1xx/Source/
+
+# Keil generated outputs
+flight_hal/MDK-ARM/flight_hal/
+flight_hal/MDK-ARM/startup_stm32f103xb.lst
